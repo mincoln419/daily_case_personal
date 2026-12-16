@@ -10,7 +10,7 @@ App Store 제출에 필요한 공개 페이지입니다. GitHub Pages로 배포�
 | `app-ads.txt` | AdMob 판매자 인증 | 스토어 등록의 개발자 웹사이트가 이 도메인이어야 함 |
 
 ## 배포 전
-1. 세 HTML 파일의 `CONTACT_EMAIL`을 연락받을 이메일로 바꿉니다(바꾸지 않으면 워크플로가 실패하도록 막아 둠).
+1. 연락처 이메일은 mincoln419@naver.com으로 채워 두었습니다(`CONTACT_EMAIL`이 다시 생기면 워크플로가 실패).
 2. GitHub에 저장소를 만들고 푸시합니다.
 3. 저장소 Settings > Pages > Source를 **GitHub Actions**로 바꿉니다.
 4. `main`에 푸시하면 `.github/workflows/pages.yml`이 배포합니다.
